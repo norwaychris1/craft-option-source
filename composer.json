@@ -1,0 +1,49 @@
+{
+  "name": "urgesta/craft-option-source",
+  "description": "Dropdown, radio button, checkbox and multi-select fields whose options come from a Twig snippet.",
+  "type": "craft-plugin",
+  "keywords": [
+    "craft",
+    "craftcms",
+    "plugin",
+    "fields",
+    "dropdown",
+    "options",
+    "dynamic"
+  ],
+  "license": "proprietary",
+  "authors": [
+    {
+      "name": "Urgesta AS"
+    }
+  ],
+  "require": {
+    "php": ">=8.2",
+    "craftcms/cms": "^5.0.0"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^10.5 || ^11.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "urgesta\\optionsource\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "urgesta\\optionsource\\tests\\": "tests/"
+    }
+  },
+  "extra": {
+    "handle": "urgesta-option-source",
+    "name": "Option Source",
+    "developer": "Urgesta AS",
+    "documentationUrl": "https://github.com/norwaychris1/craft-option-source/blob/main/README.md",
+    "class": "urgesta\\optionsource\\Plugin",
+    "changelogUrl": "https://raw.githubusercontent.com/norwaychris1/craft-option-source/main/CHANGELOG.md"
+  },
+  "support": {
+    "issues": "https://github.com/norwaychris1/craft-option-source/issues",
+    "docs": "https://github.com/norwaychris1/craft-option-source/blob/main/README.md"
+  }
+}
