@@ -1,5 +1,10 @@
 # Release Notes for Option Source, for Craft
 
+## 1.0.1 - 2026-12-25
+
+### Changed
+- Package description, keywords and the first line of the README now say "dynamic" dropdown, the words people search for. No code changed.
+
 ## 1.0.0 - 2026-12-24
 
 ### Added

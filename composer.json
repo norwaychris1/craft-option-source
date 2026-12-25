@@ -1,6 +1,6 @@
 {
   "name": "urgesta/craft-option-source",
-  "description": "Dropdown, radio button, checkbox and multi-select fields whose options come from a Twig snippet.",
+  "description": "Dynamic dropdown, radio button, checkbox and multi-select fields whose options come from a Twig snippet.",
   "type": "craft-plugin",
   "keywords": [
     "craft",
@@ -8,6 +8,11 @@
     "plugin",
     "fields",
     "dropdown",
+    "dynamic dropdown",
+    "dynamic options",
+    "dynamic fields",
+    "select",
+    "twig",
     "options",
     "dynamic"
   ],

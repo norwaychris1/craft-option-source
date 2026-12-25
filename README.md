@@ -1,6 +1,6 @@
 # Option Source, for Craft
 
-Option Source adds four field types to Craft CMS: Dropdown, Radio Buttons, Checkboxes and Multi-select. They work like Craft's own fields, with one difference. The options are not typed into a table. They come from a Twig snippet in the field's settings, so the list can follow your entries, categories, globals or anything else Twig can reach.
+Option Source adds four dynamic field types to Craft CMS: Dropdown, Radio Buttons, Checkboxes and Multi-select. They work like Craft's own fields, with one difference. The options are not typed into a table. They come from a Twig snippet in the field's settings, so the list can follow your entries, categories, globals or anything else Twig can reach.
 
 The plugin stores nothing of its own, makes no call to an outside server and collects no data.
 
